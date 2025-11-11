@@ -24,4 +24,4 @@ public class RPGManager : MonoBehaviour
             Debug.Log($"{lista[i].nome} ha adesso {lista[i].hp}hp dopo aver preso danni");
         }
     }
-}
+} 
